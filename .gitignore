@@ -1,0 +1,28 @@
+# Build artifacts
+*.exe
+*.o
+*.res
+*.idmbak
+*.tmp
+
+# IDE / editor files
+.vscode/
+*.filters
+*.tfw
+
+# CMake
+cmake-build-debug/
+build/
+CMakeCache.txt
+CMakeFiles/
+build/
+# Visual Studio
+*.sln
+*.suo
+*.user
+*.vcxproj
+*.filters
+*.props
+
+# Debug symbols
+*.pdb

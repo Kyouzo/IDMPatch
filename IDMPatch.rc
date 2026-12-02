@@ -1,0 +1,3 @@
+// Embeds IDMPatch.manifest as resource 1 / RT_MANIFEST so the binary asks for
+// elevation before it touches Program Files.
+1 24 "IDMPatch.manifest"
