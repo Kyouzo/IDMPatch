@@ -4,7 +4,7 @@ Internet Download Manager licensing-state patcher.
 
 ## Description
 
-Patches `IDMan.exe` to remove the 15-day trial expiry and register the software.
+Patches `IDMan.exe` to remove the 15/30-day trial expiry and register the software.
 Applies three patches derived from static analysis of IDM v6.43b19:
 
 - **Patch A**: Replaces the trial-length computation instruction pair at `sub_44D0A0`
