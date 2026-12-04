@@ -28,7 +28,7 @@ signature survives.
 
 - Windows (tested on Windows 10/11)
 - MinGW-w64 g++ or MSVC 
-* [gcc-g++](https://sourceforge.net/projects/gcc-win64/)
+* [gcc-g++ Download link](https://sourceforge.net/projects/gcc-win64/)
 - C++17 or later
 
 `IDMPatch.rc` embeds `IDMPatch.manifest`, which requests administrator rights.
